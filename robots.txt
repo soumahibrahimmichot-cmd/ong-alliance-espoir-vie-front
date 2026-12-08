@@ -1,0 +1,15 @@
+User-agent: *
+Disallow: /admin
+Disallow: /espace
+Disallow: /connexion
+Disallow: /inscription
+Disallow: /inscription-benevole
+Disallow: /mot-de-passe-oublie
+Disallow: /reinitialiser-mot-de-passe
+Disallow: /confirmer-mot-de-passe
+Disallow: /verifier-email
+Disallow: /besoin-d-aide/merci
+Disallow: /recherche
+Disallow: /charte
+
+Sitemap: http://127.0.0.1:8765/sitemap.xml
